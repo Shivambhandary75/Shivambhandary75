@@ -96,13 +96,11 @@ Building projects, solving problems, and exploring new technologies.
 
 ---
 ## Contribution Graph
-
-<div align="center">
-
-<img alt="GitHub Contribution Pac-Man" src="https://raw.githubusercontent.com/Shivambhandary75/Shivambhandary75/output/pacman-contribution-graph.svg#gh-dark-mode-only" />
-
-</div>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg">
+</picture>
 ---
 
 <div align="center">
