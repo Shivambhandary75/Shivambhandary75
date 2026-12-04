@@ -1,5 +1,4 @@
-
-name: Generate Contribution Snake
+name: Generate Contribution Pac-Man
 
 on:
   schedule:
@@ -17,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
+      - name: Generate Pac-Man Contribution Graph
+        uses: abozanona/github-contribution-pacman@main
         with:
           github_user_name: Shivambhandary75
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/pacman.svg
+            dist/pacman-dark.svg?palette=github-dark
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
