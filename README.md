@@ -107,7 +107,7 @@ Building projects, solving problems, and exploring new technologies.
 
 <div align="center">
 
-###  Let's Connect!
+
 
 Feel free to reach out:
 
