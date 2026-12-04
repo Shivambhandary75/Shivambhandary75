@@ -1,9 +1,9 @@
 <div align="center">
   
   # Hi there, I'm Shivam S
-  ### Full-Stack Developer • Software Engineer
+  ### Full-Stack Developer 
 
-  **Mangaluru, India** • **[Portfolio](https://shivamsbhandary.vercel.app)**
+  **Mangaluru, India** 
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-s)
   [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shivamsbhandary.vercel.app)
@@ -45,12 +45,18 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase" width="40"/>
 </p>
 
-### Cloud, DevOps & Developer Tools
+### Cloud, Hosting & APIs
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40"/>
+  <img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render" title="Render" width="40"/>
+  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" alt="Cloudinary" title="Cloudinary" width="40"/>
+  <img src="https://cdn.simpleicons.org/googlemaps/4285F4" alt="Google Maps API" title="Google Maps API" width="40"/>
+</p>
+
+### Developer Tools
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud / Maps APIs" title="Google Cloud / Maps APIs" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40"/>
 </p>
 
