@@ -11,12 +11,7 @@
 
 </div>
 
----
 
-## About Me
-I'm a Computer Science Engineering undergraduate at St. Joseph Engineering College (`CGPA: 9.36`) interested in full-stack web development, real-time geolocation applications, and hackathons[cite: 1].
-
----
 
 ## Tech Stack & Tools
 
