@@ -14,7 +14,7 @@ Building projects, solving problems, and exploring new technologies.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 ### Programming Languages
 
@@ -97,12 +97,11 @@ Building projects, solving problems, and exploring new technologies.
 </div>
 
 ---
-
-##  Contribution Graph
+## Contribution Graph
 
 <div align="center">
 
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Shivambhandary75/Shivambhandary75/output/github-contribution-grid-snake-dark.svg" />
+<img alt="GitHub Contribution Pac-Man" src="https://raw.githubusercontent.com/Shivambhandary75/Shivambhandary75/output/pacman-dark.svg" />
 
 </div>
 
