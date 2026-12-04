@@ -3,11 +3,11 @@
   # Hi there, I'm Shivam S
   ### Full-Stack Developer 
 
-  **Mangaluru, India** 
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-s)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=internetarchive&logoColor=white)](https://shivamsbhandary.vercel.app)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/ShivamS75)
+
+  [![LinkedIn](https://www.linkedin.com/in/shivam-s)
+  [![Portfolio](https://shivamsbhandary.vercel.app)
+  [![LeetCode](https://leetcode.com/ShivamS75)
 
 </div>
 
@@ -79,5 +79,5 @@
 ---
 
 <div align="center">
-  <sub>Feel free to reach out via email at <a href="mailto:shivambhandary5@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" title="Gmail" width="14" height="14" style="vertical-align: -2px;"/> shivambhandary5@gmail.com</a></sub>
+  <sub>Feel free to reach out via email at <a href="mailto:shivambhandary5@gmail.com"> shivambhandary5@gmail.com</a></sub>
 </div>
