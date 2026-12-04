@@ -97,7 +97,7 @@ Building projects, solving problems, and exploring new technologies.
 ---
 
 
-## Contribution Graph
+## HeatMap
 <div align="center">
 
 <img alt="GitHub Contribution Pac-Man" src="https://raw.githubusercontent.com/Shivambhandary75/Shivambhandary75/output/pacman-contribution-graph.svg#gh-dark-mode-only" />
